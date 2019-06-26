@@ -17,3 +17,8 @@ For adding static bodies, a STL file can be used. These files can be made in pro
 
 One example of a static body added to the urdf can be found in base.urdf. This is linked to the part under   <!-- base --> in ur5_robot.urdf.xacro
 
+### Adding moving bodies
+For adding moving bodies, different STL files are used. These files are linked to each other and the link can be used as a joint. The details for this can be found here: http://wiki.ros.org/urdf/XML/joint
+
+After following the previous steps, controllers are necessary for controlling the joints. One example for a controller is gripper_controller_ur5.yaml, which is in the controller folder of this package.
+More information about controllers can be found: http://gazebosim.org/tutorials/?tut=ros_control 
