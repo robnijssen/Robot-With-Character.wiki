@@ -1,8 +1,8 @@
-If you want to create more of your own movements, the easiest way is to create a new sequence of pose goals and play it back. After testing the multiple options MOVEIT gives (joints states, pose goals and cartesian paths), we found out you get the most smooth motions if you plan and execute a cartesian path. This smooth movement will result in a more realistic 'character'. However, some functional movements (movements that don't really ad character) still need to be planned with either joint or pose goals so we kept this functionality. 
+If you want to create more of your own movements, the easiest way is to create a new sequence of pose goals and play it back. After testing the multiple options MOVEIT has(joints states, pose goals and cartesian paths), we found out you get the most smooth motions if you plan and execute a cartesian path. This smooth movement will result in a more realistic 'character'. However, some functional movements (movements that don't really ad character but are needed to play the dice game) still need to be planned with either joint or pose goals so we kept this functionality. 
 
-We created a program the eases the process of creating a new sequence of movements. What this program does is essentially save the current joints states and end effector pose (x, y, z, rx, ry, rz, w). By free jogging the arm and pressing ENTER you can create a new file that contains your recorded sequence. 
+We created a program the eases the process of creating a new sequence of movements. What this program does is essentially save the current joints states and end effector pose (x, y, z, rx, ry, rz, w). By free jogging the real arm and pressing ENTER in the terminal, you can quickly create a new file that contains your recorded sequence. 
 
-We save the poses to a .ini file. An useful feature off this filetype is that you can add a section names for different parts. 
+We save the poses to a .ini file. A useful feature off this filetype is that you can add a section name for different parts. 
 
 If you want more information about this filetype and how to use it in python, please take a look at this link. 
 
@@ -25,6 +25,9 @@ The program will guide you through the process. Make sure the actual robot state
 Run the movement test node with:
 
 ` rosrun close_encounters_ur5 movement_test_node.py `
+
+This is a node made for testing purpose only. After testing the move, you can place it in your state machine. 
+
 
  The movement_test_node will ask you to provide the path to the .ini file you want to playback. Make sure you provide the right path, otherwise the program will not work. 
 
