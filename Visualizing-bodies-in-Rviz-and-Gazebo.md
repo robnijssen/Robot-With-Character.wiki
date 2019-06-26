@@ -9,7 +9,7 @@ The base_link of the UR5 is in the exact same place as world. This is because of
 ## Gazebo
 The complete robot arm is implemented in Gazebo. This means that the seperate parts have inertia and that the controllers are working correctly. The controllers for the arm and for the gripper can be used seperately, with rostopic pub or with making a python script.
 
-The issue with the current implementation in Gazebo is the ground_plane. The base_link of the robot arm is in the exact same spot as world. The top plate of the base that is currently used is slightly lower then base_link. This means that the top plate of the base is underneath the ground_plane. In Gazebo, bodies are not able to move through the ground_plane. This might give problems when trying to pick up object that are not elevated.
+The issue with the current implementation in Gazebo is the ground_plane. The base_link of the robot arm is in the exact same spot as world. The top plate of the base that is currently used is slightly lower then base_link. This means that the top plate of the base is underneath the ground_plane. In Gazebo, bodies are not able to move through the ground_plane. This creates problems.
 
 ## Adding or changing bodies
 ### Adding static bodies
