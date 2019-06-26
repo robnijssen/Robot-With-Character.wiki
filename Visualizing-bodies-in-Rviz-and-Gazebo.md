@@ -21,4 +21,4 @@ One example of a static body added to the urdf can be found in base.urdf. This i
 For adding moving bodies, different STL files are used. These files are linked to each other and the link can be used as a joint. The details for this can be found here: http://wiki.ros.org/urdf/XML/joint
 
 After following the previous steps, controllers are necessary for controlling the joints. One example for a controller is gripper_controller_ur5.yaml, which is in the controller folder of this package.
-More information about controllers can be found: http://gazebosim.org/tutorials/?tut=ros_control 
+More information about controllers can be found here: http://gazebosim.org/tutorials/?tut=ros_control 
