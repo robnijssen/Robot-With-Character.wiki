@@ -3,7 +3,7 @@
 ## UR5 
 In the case of this assignment, the UR5 was used. The goal of this tutorial is to make use of the original files as much as possible. This is done by making universal_robot a dependency and by creating a own package in which the changed files are located. This way, the original package of the UR5 is used and the package of robot-with-character is as small as possible.
 
-### Robot-with-character package - Folder explanation
+## Robot-with-character package - Folder explanation
 The package that is made contains the following folders:
 
 ![package](https://user-images.githubusercontent.com/49899007/60253376-58148180-98cc-11e9-9a52-890bb02302be.png)
@@ -40,3 +40,47 @@ The robotiq_description and robotiq_gazebo folders are directly from an other gi
 `git clone https://github.com/utecrobotics/robotiq`
 
 The scripts folder was for testing purposes. It has no real use other then testing if the robot arm and the controllers work correctly.
+
+
+## Robot-with-character package - File explanation
+In this part of the tutorial, individual files are explained. For example, on how to add static objects, how to add a controller to a moving object and how to arrange the different launch files to work correctly.
+
+### Static objects
+For this example, the custom base is explained. 
+
+![base](https://user-images.githubusercontent.com/49899007/60265863-0f1df680-98e7-11e9-8f29-d429321a7ee3.png)
+
+At the top of the base.urdf file, you can see the macro name and params. You can refer to the name and these params later on.
+
+Next the joint where the two objects are linked, in this case the custom base and the base_link of the UR5 robot, is created. In this case the joint is fixed, so it is not able to move. Other kind of joints are explained later on. 
+
+After creating the joint, the values of the link (the custom base) are filled in. When using Gazebo, it is really important to make sure the object has mass and inertia.
+
+The meshes are used in line 33 and 47. The STL is loaded in. The mesh of line 33 is solely for visuals. The mesh of line 47 is solely for collision purposes. A scale of 0.001 is used, due to the fact that the simulation uses much smaller objects then are drawn in programs like SolidWorks or Inventor.
+
+You can add colors and materials in a urdf file as well, but in this case the base is plain grey.
+
+### Moving objects
+Disclaimer: Only already existing urdf/xacro files from other developers are used for moving objects, like the arm and the gripper. 
+
+For this example, the already existing robotiq gripper urdf.xacro is used. This is in the next folder: ~/ur5/robotiq_description/urdf
+
+![robotiq](https://user-images.githubusercontent.com/49899007/60267213-024ed200-98ea-11e9-8954-ec10b340a3b0.png)
+
+Several links are linked together with joints. As you can see in the picture, the joint is from the type "revolute". This means it can rotate around. More information about the different joint types can be found here: http://wiki.ros.org/urdf/XML/joint
+
+In the case of the robotiq gripper, mimic is used for the different joints. This means that all the joints are able to be moved with controlling just one joint. More information about 'mimic' can be found here: http://wiki.ros.org/urdf/XML/joint
+
+Other from the multiple links that are linked together with joints that are of a type that can rotate around, not much is different. The individual links still need mass and inertia for Gazebo and the links are still connected in relation to their 'parent link'.
+
+To make sure the "revolute" joint type is able to rotate, a controller is mandatory. This is explained in the next chapter.
+
+### Controller
+For this example, the custom controller for the robotiq gripper is explained. The controller is in this folder: ~/ur5/controller.
+
+![Gripper_controller](https://user-images.githubusercontent.com/49899007/60268276-578be300-98ec-11e9-84a7-b4c7c4ab0450.png)
+
+As stated in the picture above, this controller only controls robotiq_85_left_knuckle_joint. This is due to the mimic function explained in moving objects part. This controller can be used individually with publishing to /gripper_controller/follow_joint_trajectory/goal via rostopic pub or via a python script.
+
+
+
