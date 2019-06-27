@@ -12,4 +12,15 @@ The package that is made contains the following folders:
 This folder contains a custom base, a custom camera, a custom camera mount, a gripper from a robotiq package and the UR5 urdf.
 
 ![urdf](https://user-images.githubusercontent.com/49899007/60253919-3bc51480-98cd-11e9-9423-b5ef39adac6c.png)
+All of the files in the URDF folder are changed in comparison to the original ones. The 'main' files are the ur5_robot.urdf.xacro and the ur5_joint_limited_robot.urdf.xacro. In here, all of the other urdf/xacro files are combined to publish the complete robot arm to robot_description.
+
+### Meshes folder
+This folder contains several STL files. All of them are added on top of the UR5 ones that are in the universal_robot package. These files are all linked to their own urdf files. 2001.stl is the camera mount, basev_1.STL is our custom base, logitech_webcam_c270.STL is the webcam that is used for the project. The schunk files are not used. The used gripper is in the robotiq_description folder.
+
+![meshes](https://user-images.githubusercontent.com/49899007/60256413-c27bf080-98d1-11e9-96c3-4b9a5b9ffe1b.png)
+
+### Config folder
+This folder contains one file. This is ur5.srdf. This file is to disable certain collisions, so it is a very important file in order to simulate. 
+
+![config](https://user-images.githubusercontent.com/49899007/60257495-daed0a80-98d3-11e9-985f-1a31ace7cc8f.png)
 
