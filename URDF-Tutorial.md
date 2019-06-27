@@ -9,4 +9,6 @@ The package that is made contains the following folders:
 ![package](https://user-images.githubusercontent.com/49899007/60253376-58148180-98cc-11e9-9a52-890bb02302be.png)
 
 ### URDF folder
+This folder contains a custom base, a custom camera, a custom camera mount, a gripper from a robotiq package and the UR5 urdf.
 ![urdf](https://user-images.githubusercontent.com/49899007/60253919-3bc51480-98cd-11e9-9423-b5ef39adac6c.png)
+
