@@ -29,4 +29,9 @@ This folder contains one file. This is the custom controller for the gripper. Th
 
 ![controller](https://user-images.githubusercontent.com/49899007/60263146-4046f880-98e0-11e9-8c42-d19cc0ce65ce.png)
 
+### Launch folder
+This launch folder contains several launch files, which are all connected to each other in one way or an other. The ur5_upload.launch is used in the ur5.launch file. For Rviz, demo.launch is used. For Gazebo, ur5.launch is used.
+
+![launch](https://user-images.githubusercontent.com/49899007/60264408-6752f980-98e3-11e9-980f-8e44b3f793af.png)
+
 
