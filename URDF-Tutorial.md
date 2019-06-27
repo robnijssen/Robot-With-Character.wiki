@@ -24,3 +24,9 @@ This folder contains one file. This is ur5.srdf. This file is to disable certain
 
 ![config](https://user-images.githubusercontent.com/49899007/60257495-daed0a80-98d3-11e9-985f-1a31ace7cc8f.png)
 
+### Controller folder
+This folder contains one file. This is the custom controller for the gripper. The controller is used to simulate the movements of the gripper joints in Rviz and Gazebo.
+
+![controller](https://user-images.githubusercontent.com/49899007/60263146-4046f880-98e0-11e9-8c42-d19cc0ce65ce.png)
+
+
