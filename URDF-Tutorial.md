@@ -82,5 +82,21 @@ For this example, the custom controller for the robotiq gripper is explained. Th
 
 As stated in the picture above, this controller only controls robotiq_85_left_knuckle_joint. This is due to the mimic function explained in moving objects part. This controller can be used individually with publishing to /gripper_controller/follow_joint_trajectory/goal via rostopic pub or via a python script.
 
+### Combining different urdf files
+Combining the different urdf files is done in ur5_robot.urdf.xacro and in ur5_joint_limited_robot.urdf.xacro (when using limited:=true). For the explanation, ur5_robot.urdf.xacro is used.
+
+![combining_urdf](https://user-images.githubusercontent.com/49899007/60269037-fbc25980-98ed-11e9-8d42-c9a540fedef6.png)
+
+At line 10, the UR5 visualization is added. At line 19, the gripper is added. This gripper is directly linked to the parent 'ee_link'. It is only rotated 180 degrees around the roll axis.
+
+At line 25 a ground plane is added to the Gazebo simulation. This information is not used in this project.
+
+At line 31, the custom base is added. This object is linked to 'world'. The position of this object can be seen in line 34.
+
+At line 37 the camera mount is added. The parent link is 'ee_link'. The position of the camera mount in relation to the parent link can be seen in line 40.
+
+At line 44, the camera is added. The parent link is 'ee_link'. The position of the camera in relation to the parent link can be seen in line 47.
+
+## Launch file
 
 
