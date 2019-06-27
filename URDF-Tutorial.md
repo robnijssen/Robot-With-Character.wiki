@@ -98,5 +98,18 @@ At line 37 the camera mount is added. The parent link is 'ee_link'. The position
 At line 44, the camera is added. The parent link is 'ee_link'. The position of the camera in relation to the parent link can be seen in line 47.
 
 ## Launch file
+To launch the simulation, a launch file is needed. In comparison to the original files, some things are altered. The example that is used for this tutorial is the demo.launch in the folder: ~/src/ur5/launch
+
+![demo_launch](https://user-images.githubusercontent.com/49899007/60272007-a1c49280-98f3-11e9-84fd-4924cc486e80.png)
+
+As can be seen in line 14, the file that is linked towards is in the same launch folder as the demo.launch. This means that the file that this launch file is referring to, is altered as well. 
+
+In line 45, you can see that the file is in ur5_moveit_config. This is in the original universal_robot package and is not altered.
+
+For launch files, it is kind of like a web. One launch file links to an other that links to an other again. All the files that are in ~/src/ur5/launch are altered to fit the purpose of this project, namely being able launch it in Rviz and in Gazebo with controllers and surrounding objects. 
+
+## Making your own package
+
+In case you want to make your own package with an UR5 in some sort of similar fashion, I suggest you to copy the exact same files as showed at the start of this tutorial and alter them in such a way that they can communicate with each other.
 
 
