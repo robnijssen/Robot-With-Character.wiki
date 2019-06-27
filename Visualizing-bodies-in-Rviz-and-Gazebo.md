@@ -12,6 +12,7 @@ The complete robot arm is implemented in Gazebo. This means that the seperate pa
 The issue with the current implementation in Gazebo is the ground_plane. The base_link of the robot arm is in the exact same spot as world. The top plate of the base that is currently used is slightly lower then base_link. This means that the top plate of the base is underneath the ground_plane. In Gazebo, bodies are not able to move through the ground_plane. This creates problems.
 
 ## Adding or changing bodies
+For more detailed information, look at https://github.com/robnijssen/Robot-With-Character/wiki/URDF-Tutorial
 ### Adding static bodies
 For adding static bodies, a STL file can be used. These files can be made in programs like SolidWorks or Inventor. The size of the STL file are thousand times as big as the ones used for simulation, so a scale has to be used. For Gazebo, inertia must be added. 
 
