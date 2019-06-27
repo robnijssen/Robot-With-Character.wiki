@@ -34,4 +34,9 @@ This launch folder contains several launch files, which are all connected to eac
 
 ![launch](https://user-images.githubusercontent.com/49899007/60264408-6752f980-98e3-11e9-980f-8e44b3f793af.png)
 
+### Other folders
+The robotiq_description and robotiq_gazebo folders are directly from an other github:
 
+`git clone https://github.com/utecrobotics/robotiq`
+
+The scripts folder was for testing purposes. It has no real use other then testing if the robot arm and the controllers work correctly.
