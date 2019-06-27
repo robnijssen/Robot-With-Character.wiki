@@ -6,4 +6,4 @@ In the case of this assignment, the UR5 was used. The goal of this tutorial is t
 ### Robot-with-character package
 The package we use contains the following folders:
 
-file:///home/ubuntu/Pictures/URDF%20Tutorial/Screenshot%20from%202019-06-27%2010-59-22.png
+https://user-images.githubusercontent.com/49899007/60253376-58148180-98cc-11e9-9a52-890bb02302be.png
