@@ -6,7 +6,7 @@ Explaining how the OpenCV parts inside the script work, is not inside the scope 
 
 We made a ROS python script which makes use of a rosservice to make sure we only run the vision class we need at that specific moment. This way we don't need to start the camera each time we need to check a different part. 
 
-To add your own vision modules, make sure you create it as a class for that specific module. Then add your own mode inside the service file and add your module inside the vision node in this function in the same way we did it: 
+To add your own vision modules, make sure you create it as a class for that specific module. Then add your own mode inside the service file ( catkin_make after doing this)  and add your module inside the vision node in this function in the same way we did it: 
 
 ` def set_vision_checks(self, mode): ` 
 
@@ -48,6 +48,11 @@ To add your own vision modules, make sure you create it as a class for that spec
 
         return visionConstants.result
 `
+
+
+for more information about rosservice, please refer to this link: 
+
+http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29 
 
 When a specific mode is activated, it will start publishing the data needed for the statemachine. For example, it will publish whether or not there is a cup detected.
 
