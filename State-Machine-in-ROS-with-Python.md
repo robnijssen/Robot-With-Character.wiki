@@ -6,7 +6,8 @@ In the package close_encounters_ur5, there is a python script callen state_machi
 ## How to build a state machine for a single ROS node
 To build a working state machine using this method, a few classes must be defined and instantiated. One class must be made with the StateMachineBlueprint, and a few classes must be made with the StateBlueprint. Then, all of the classes must all be instantiated, and the runAll function must be started. The example below shows the steps above.
 
-'#!/usr/bin/env python
+'
+#!/usr/bin/env python
 import sys
 import rospy
 
@@ -64,7 +65,8 @@ if __name__ == '__main__':
 		ExampleMachine().runAll() # the program will stay in this function till shutdown
 
 	except rospy.ROSInterruptException:
-		pass'
+		pass
+'
 
 ## How to build a state machine for multiple ROS nodes
 Build a state machine for multiple nodes using this method works the same as for a single node, though some way of communicating must be established between the nodes. 
