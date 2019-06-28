@@ -24,4 +24,5 @@ For adding moving bodies, different STL files are used. These files are linked t
 The UR5 arm is made this way. So is the robotiq gripper, which is in the robotiq_description in this package.
 
 After following the previous steps, controllers are necessary for controlling the joints. One example for a controller is gripper_controller_ur5.yaml, which is in the controller folder of this package. This is further explained in https://github.com/robnijssen/Robot-With-Character/wiki/URDF-Tutorial
+
 More information about controllers can be found here: http://gazebosim.org/tutorials/?tut=ros_control 
