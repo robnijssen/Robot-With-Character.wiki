@@ -9,19 +9,19 @@ The base_link of the UR5 is in the exact same place as world. This is because of
 ## Gazebo
 The complete robot arm is implemented in Gazebo. This means that the seperate parts have inertia and that the controllers are working correctly. The controllers for the arm and for the gripper can be used seperately, with rostopic pub or with making a python script.
 
-The issue with the current implementation in Gazebo is the ground_plane. The base_link of the robot arm is in the exact same spot as world. The top plate of the base that is currently used is slightly lower then base_link. This means that the top plate of the base is underneath the ground_plane. In Gazebo, bodies are not able to move through the ground_plane. This creates problems.
+The issue with the current implementation in Gazebo is the ground_plane. The base_link of the robot arm is in the exact same spot as world. The top plate of the base that is currently used is slightly below the base_link. This means that the top plate of the base is underneath the ground_plane. In Gazebo, bodies are not able to move through the ground_plane. This creates problems.
 
 ## Adding or changing bodies
 For more detailed information, look at https://github.com/robnijssen/Robot-With-Character/wiki/URDF-Tutorial
 ### Adding static bodies
-For adding static bodies, a STL file can be used. These files can be made in programs like SolidWorks or Inventor. The size of the STL file are thousand times as big as the ones used for simulation, so a scale has to be used. For Gazebo, inertia must be added. 
+For adding static bodies, a STL file can be used. These files can be made in programs like SolidWorks or Inventor. The size of the STL file are thousand times as big as the ones used for simulation, so a scale is used. For Gazebo, inertia must be added. 
 
-One example of a static body added to the urdf can be found in base.urdf. This is linked to the part under   <!-- base --> in ur5_robot.urdf.xacro
+One example of a static body added to the urdf can be found in base.urdf. This is linked to the part under   $<!-- base -->$ in ur5_robot.urdf.xacro
 
 ### Adding moving bodies
 For adding moving bodies, different STL files are used. These files are linked to each other and the link can be used as a joint. The details for this can be found here: http://wiki.ros.org/urdf/XML/joint
 
 The UR5 arm is made this way. So is the robotiq gripper, which is in the robotiq_description in this package.
 
-After following the previous steps, controllers are necessary for controlling the joints. One example for a controller is gripper_controller_ur5.yaml, which is in the controller folder of this package.
+After following the previous steps, controllers are necessary for controlling the joints. One example for a controller is gripper_controller_ur5.yaml, which is in the controller folder of this package. This is further explained in https://github.com/robnijssen/Robot-With-Character/wiki/URDF-Tutorial
 More information about controllers can be found here: http://gazebosim.org/tutorials/?tut=ros_control 
