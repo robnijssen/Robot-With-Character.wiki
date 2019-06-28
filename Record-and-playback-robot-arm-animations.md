@@ -18,7 +18,7 @@ After that, run:
 
 ` rosrun close_encounters_ur5 joint_angles_to_ini.py `
 
-The program will guide you through the process. Make sure the actual robot state shows up in rviz. If that is not the case, try to reconnect to the robot and make sure you follow the set-up.
+The program will guide you through the process. Make sure the actual robot state shows up in rviz. If that is not the case, try to reconnect to the robot and make sure you follow the set-up in the README.
 
 ### How to play back a recorded animation 
 
