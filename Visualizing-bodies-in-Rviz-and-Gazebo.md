@@ -16,7 +16,7 @@ For more detailed information, look at https://github.com/robnijssen/Robot-With-
 ### Adding static bodies
 For adding static bodies, a STL file can be used. These files can be made in programs like SolidWorks or Inventor. The size of the STL file are thousand times as big as the ones used for simulation, so a scale is used. For Gazebo, inertia must be added. 
 
-One example of a static body added to the urdf can be found in base.urdf. This is linked to the part under <!-- base --> in ur5_robot.urdf.xacro
+One example of a static body added to the urdf can be found in base.urdf. This is linked to the part under the header <--base--> in ur5_robot.urdf.xacro
 
 ### Adding moving bodies
 For adding moving bodies, different STL files are used. These files are linked to each other and the link can be used as a joint. The details for this can be found here: http://wiki.ros.org/urdf/XML/joint
