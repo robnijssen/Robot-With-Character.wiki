@@ -1,3 +1,5 @@
+### Intro
+
 If you want to create more of your own movements, the easiest way is to create a new sequence of pose goals and play it back. After testing the multiple options MOVEIT has(joints states, pose goals and Cartesian paths), we found out you get the most smooth motions if you plan and execute a Cartesian path. This smooth movement will result in a more realistic 'character'. However, some functional movements (movements that don't really add character but are needed to play the dice game) still need to be planned with either joint or pose goals so we kept this functionality. 
 
 We created a program that eases the process of creating a new sequence of movements. What this program does is essentially save the current joints states and end effector pose (x, y, z, rx, ry, rz, w). By free jogging the real arm and pressing ENTER in the terminal, you can quickly create a new file that contains your recorded sequence. 
