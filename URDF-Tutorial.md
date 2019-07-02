@@ -1,7 +1,8 @@
 # Visualizing objects in Rviz
 
 ## Visualization of the whole package
-The complete environment with base, play field, camera and robot arm can be seen in the picture below.
+The complete environment with base, play field, camera and robot arm can be seen in the picture below:
+
 ![ScreenshotURDF](https://user-images.githubusercontent.com/49899007/60519575-1cbaee00-9ce4-11e9-9dae-a34bf0e17cc8.png)
 
 
