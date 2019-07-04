@@ -4,6 +4,15 @@ At first, the plan was to build a state machine. When we started designing, we c
 
 ## How the code was built chronologically
 Below, a diagram is shown that gives an insight in how the code was developed.
+It started with a pick&place program in ROS. Then, Python state machines were researched and a system was designed from there. This system consisted of a control state machine, state machines controlled by the state machine, and functions sending movements to the move group.
+Then, Vision was added in a separate node. At this point, it only contains face recognition. Later, dice detection, pip detection, and cup detection is implemented.
+To decrease the amount of nodes, the functions were split into the state machines and a move queue. A gripper control was implemented into the state machines, and a position memory node was added.
+Huge lag spikes were observed throughout the system at this point, caused by the move queue waiting for the move group to finish the move before moving on. This was fixed by separating the execution of the move from the move queue; creating the move executor.
+To make the layout less obscure, states were added.
+Ini files were added to save waypoints separate from the state machines.
+A first demo was due soon. For this, a state machine was made which asks the user what is happening, and then executing movements depending on the input.
+Since the end of the project got closer, the debugging of the big system created was stopped, and the lessons learnt from there were used to implement vision into the demo.
+Some more improvements led to the final code structure.
 
 ![](https://drive.google.com/uc?export=view&id=18s5KykcnhvAosxuWEakoW3mlzok43Kjl)
 
